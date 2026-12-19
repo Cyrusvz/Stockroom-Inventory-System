@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#176b58">
+<title>Stockroom — Inventory Management</title>
+<link rel="stylesheet" href="stockroom_inventory_dashboard.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><span class="brand-mark"></span><span class="brand-name">Stockroom</span></div>
+    <nav class="nav" aria-label="Main navigation">
+      <button class="active" data-page="Dashboard" aria-label="Dashboard"><span class="nav-icon">▦</span><span class="nav-label">Dashboard</span></button>
+      <button data-page="Items" aria-label="Items"><span class="nav-icon">⬡</span><span class="nav-label">Items</span></button>
+      <button data-page="Orders" aria-label="Orders"><span class="nav-icon">▱</span><span class="nav-label">Orders</span></button>
+      <button data-page="Locations" aria-label="Locations"><span class="nav-icon">♧</span><span class="nav-label">Locations</span></button>
+      <button data-page="Reports" aria-label="Reports"><span class="nav-icon">▥</span><span class="nav-label">Reports</span></button>
+      <button data-page="Settings" aria-label="Settings"><span class="nav-icon">⚙</span><span class="nav-label">Settings</span></button>
+      <button id="logoutBtn" aria-label="Logout"><span class="nav-label">Logout</span></button>
+    </nav>
+  </aside>
+  <main>
+    <header class="topbar">
+      <div><h1 id="pageTitle">Inventory overview</h1><div class="subhead" id="pageSubtitle">Stockroom workspace</div></div>
+      <div class="actions" id="pageActions"></div>
+    </header>
+    <div id="mainContent" aria-live="polite"></div>
+  </main>
+</div>
+<div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+  <div class="modal" id="modalContent" role="dialog" aria-modal="true"></div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="stockroom_inventory_dashboard.js"></script>
+</body>
+</html>

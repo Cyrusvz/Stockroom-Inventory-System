@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in · Stockroom</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+  <main class="login-wrap">
+    <div class="login-brand">
+      <span class="brand-mark"></span>
+      <span class="brand-name">Stockroom</span>
+    </div>
+
+    <section class="login-card" aria-labelledby="loginTitle">
+      <h1 id="loginTitle">Sign in</h1>
+      <p class="login-sub">Admin and staff access to your inventory workspace</p>
+
+      <div id="error" class="login-error" role="alert" hidden></div>
+
+      <form id="loginForm" novalidate>
+        <label for="username">Username</label>
+        <input id="username" name="username" type="text" autocomplete="username" autofocus required>
+
+        <label for="password">Password</label>
+        <div class="pw-field">
+          <input id="password" name="password" type="password" autocomplete="current-password" required>
+          <button type="button" id="togglePw" class="pw-toggle" aria-label="Show password">Show</button>
+        </div>
+
+        <button type="submit" id="loginBtn" class="btn-primary">Sign in</button>
+      </form>
+    </section>
+
+    <p class="login-foot"></p>
+  </main>
+  <script src="login.js"></script>
+</body>
+</html>
