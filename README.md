@@ -47,5 +47,5 @@ Roles
   change locations, or open Settings and Reports.
 
 Database
-MongoDB database name: `stockroom`
+MongoDB database name: `stockroom_inventory`
 Collections: `users`, `items`, `locations`, `orders`, `settings`
